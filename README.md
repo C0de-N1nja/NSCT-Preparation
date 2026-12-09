@@ -1,6 +1,6 @@
-# 📚 NSCT Preparation - Complete MCQ Bank
+# 📚 NSCT Preparation - Complete Bank (Part A & Part B)
 
-> **A comprehensive, community-built MCQ preparation bank for the National Skill Competency Test (NSCT) - covering all 10 official subjects with 2170+ questions, quick notes, deep dives, and curated resources.**
+> **A comprehensive, community-built preparation bank for the National Skill Competency Test (NSCT 2027) covering all 10 Part A subjects (2,170+ MCQs, quick notes, deep dives) plus Part B (AI Prompt-Writing Task).**
 
 ---
 
@@ -8,9 +8,10 @@
 
 The **National Skill Competency Test (NSCT)** is a national-level assessment for IT graduates in Pakistan, conducted by **HEC** in collaboration with **MoITT, PSEB, P@SHA, and NCEAC**, with **Virtual University of Pakistan** as the testing body.
 
-- 📅 **Test Dates:** January 23 & 24, 2027 (Tentative)
+- 📅 **Test Dates:** January 23 & 24, 2027
+- ⏱️ **Exam Structure:** Part A (2 Hours, Computing MCQs) + Part B (30 Minutes, 100-Mark AI Prompt-Writing Task)
 - 🌐 **Official Portal:** [nsct.hec.gov.pk](https://nsct.hec.gov.pk)
-- 🎯 **Purpose:** Evaluate the competency of IT graduates across core CS/IT domains
+- 🎯 **Purpose:** Evaluate the competency of IT graduates across core CS/IT domains and practical AI problem-framing
 
 ---
 
@@ -18,7 +19,7 @@ The **National Skill Competency Test (NSCT)** is a national-level assessment for
 
 | File | Subject | Weight | MCQs |
 |------|---------|--------|------|
-| `NSCT_File_00_Master-Resources` | Master Resources (YouTube + Practice Links) | - | - |
+| `NSCT_File_00_Master-Resources` | Master Resources (YouTube + Practice Links) | — | — |
 | `NSCT_File_01_Problem_Solving` | Problem Solving & Analytical Skills | **20%** | 320 |
 | `NSCT_File_02_Programming` | Programming (C++ / Java / Python) | **10%** | 240 |
 | `NSCT_File_03_DSA` | Data Structures & Algorithms | **10%** | 243 |
@@ -29,6 +30,7 @@ The **National Skill Competency Test (NSCT)** is a national-level assessment for
 | `NSCT_File_08_Ai-Ml-Learning_&_Data-Analytics` | AI / Machine Learning & Data Analytics | **10%** | 221 |
 | `NSCT_File_09_Operating-Systems` | Operating Systems | **5%** | 133 |
 | `NSCT_File_10_Cyber-Security` | Cyber Security | **5%** | 155 |
+| `NSCT_File_11_AI-Prompt-Writing` | Part B: AI Prompt-Writing Task (C1-C5 Rubric & Drills) | **100 Marks** | 4 Drills + Model Prompts |
 
 ---
 
@@ -66,11 +68,11 @@ Every subject file follows the **same consistent structure:**
 ```
 
 **Question types included:**
-- `Conceptual` - Theory and definitions
-- `Scenario-Based` - Real-world situations
-- `Code/Logic` - Read and trace code output
-- `Code-Tracing` - Step through code manually
-- `Comparison` - Difference between two concepts
+- `Conceptual` — Theory and definitions
+- `Scenario-Based` — Real-world situations
+- `Code/Logic` — Read and trace code output
+- `Code-Tracing` — Step through code manually
+- `Comparison` — Difference between two concepts
 
 ---
 
@@ -78,9 +80,10 @@ Every subject file follows the **same consistent structure:**
 
 ### Recommended Study Order (by weight):
 
-1. 🔴 **Start with Problem Solving (20%)** - highest weight, do this first
+1. 🔴 **Start with Problem Solving (20%)** - highest weight in Part A, do this first
 2. 🟠 **Then do all 10% subjects** - Programming, DSA, Databases, SE, Web Dev, Networks, AI/ML
-3. 🟢 **Finally do 5% subjects** - OS and Cyber Security
+3. 🟢 **Then do 5% subjects** - OS and Cyber Security
+4. 🟣 **Finish with Part B (`NSCT_File_11_AI-Prompt-Writing`)** - master the 6-Block Blueprint, C1-C5 rubric, and 30-min drills
 
 ### Study Strategy per File:
 
@@ -94,7 +97,7 @@ Step 6 → Revise Cheat Sheet      (before moving to next subtopic)
 ```
 
 ### For Resources:
-Open **`NSCT_File_00_Master-Resources`** - it contains:
+Open **`NSCT_File_00_Master-Resources`** — it contains:
 - ▶️ Direct YouTube playlist links (English + Hindi/Urdu) for all 10 subjects
 - 🌐 Practice websites with direct links for each subject
 
@@ -137,7 +140,7 @@ All contributions are welcome!
 
 ## ⭐ Support
 
-If this helped you, please consider giving it a **star ⭐** - it helps others find this resource too!
+If this helped you, please consider giving it a **star ⭐** — it helps others find this resource too!
 
 ---
 
