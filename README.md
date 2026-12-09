@@ -19,7 +19,7 @@ The **National Skill Competency Test (NSCT)** is a national-level assessment for
 
 | File | Subject | Weight | MCQs |
 |------|---------|--------|------|
-| `NSCT_File_00_Master-Resources` | Master Resources (YouTube + Practice Links) | — | — |
+| `NSCT_File_00_Master-Resources` | Master Resources (YouTube + Practice Links) | - | - |
 | `NSCT_File_01_Problem_Solving` | Problem Solving & Analytical Skills | **20%** | 320 |
 | `NSCT_File_02_Programming` | Programming (C++ / Java / Python) | **10%** | 240 |
 | `NSCT_File_03_DSA` | Data Structures & Algorithms | **10%** | 243 |
@@ -68,11 +68,11 @@ Every subject file follows the **same consistent structure:**
 ```
 
 **Question types included:**
-- `Conceptual` — Theory and definitions
-- `Scenario-Based` — Real-world situations
-- `Code/Logic` — Read and trace code output
-- `Code-Tracing` — Step through code manually
-- `Comparison` — Difference between two concepts
+- `Conceptual` - Theory and definitions
+- `Scenario-Based` - Real-world situations
+- `Code/Logic` - Read and trace code output
+- `Code-Tracing` - Step through code manually
+- `Comparison` - Difference between two concepts
 
 ---
 
@@ -97,7 +97,7 @@ Step 6 → Revise Cheat Sheet      (before moving to next subtopic)
 ```
 
 ### For Resources:
-Open **`NSCT_File_00_Master-Resources`** — it contains:
+Open **`NSCT_File_00_Master-Resources`** - it contains:
 - ▶️ Direct YouTube playlist links (English + Hindi/Urdu) for all 10 subjects
 - 🌐 Practice websites with direct links for each subject
 
@@ -140,7 +140,7 @@ All contributions are welcome!
 
 ## ⭐ Support
 
-If this helped you, please consider giving it a **star ⭐** — it helps others find this resource too!
+If this helped you, please consider giving it a **star ⭐** - it helps others find this resource too!
 
 ---
 
